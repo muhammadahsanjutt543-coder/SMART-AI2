@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart AI 2</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<style>
+body{font-family:Arial;background:#111;color:#fff;margin:0;padding:15px}
+h2{text-align:center}
+#chat{height:65vh;overflow:auto;background:#222;padding:10px;border-radius:10px}
+.msg{margin:10px 0;padding:10px;border-radius:10px;white-space:pre-wrap}
+.me{background:#2563eb;text-align:right}
+.ai{background:#333}
+.row{display:flex;gap:8px;margin-top:10px}
+input{flex:1;padding:12px;border-radius:10px;border:0;font-size:16px}
+button{padding:12px 18px;border:0;border-radius:10px;background:#22c55e;color:#fff;font-size:16px}
+</style>
+</head>
+<body>
+<h2>🤖 Smart AI 2</h2>
+<div id="chat"><div class="msg ai">Assalam o Alaikum! Main Smart AI 2 hun. Kuch bhi poochho.</div></div>
+<div class="row">
+<input id="q" placeholder="Sawal likho...">
+<button onclick="send()">Bhejo</button>
+</div>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}
+async function send(){
+let q=document.getElementById('q
